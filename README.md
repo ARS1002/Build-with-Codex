@@ -14,6 +14,8 @@ node --test
 
 The tests cover incomplete entries, missing telemetry, transcript formatting and the evidence upload size limit. For local use, see the [evidence guide](evidence/README.md). The journal and generated report stay in the ignored `.local/` directory. Only use synthetic examples in this public repository.
 
+See the [Windows workstation guide](docs/windows.md) for optional setup, diagnostics, local reviews and SQLite. Start a change with the [planning checklist](docs/plan.md).
+
 ## Development plan
 
 | Stage | Deliverable | Acceptance check |
