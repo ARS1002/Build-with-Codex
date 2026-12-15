@@ -1,12 +1,20 @@
-# Build with Codex · Solo challenge
+# Build with Codex
 
-**First objective** — Pick one frustrating task and demonstrate a measurable improvement in a single session. This folder currently contains challenge setup and evidence tooling.
+This repository tracks a solo entry for the [GeeksforGeeks × OpenAI build challenge](https://www.geeksforgeeks.org/build-with-codex-access-code). The current starter includes a local evidence generator and tests. Product development is pending.
 
-## Timing
+## Run the checks
 
-The [challenge page](https://www.geeksforgeeks.org/build-with-codex-access-code) gives one month from the workshop. The [workshop FAQ](https://www.geeksforgeeks.org/build-with-codex) mentions recordings and a short submission window for the workshop build. The challenge form asks for attendance date. Confirm the actual session date and whether replay participation qualifies. The download date does not establish either.
+Use Node.js 22 or newer. The checks use only built-in modules.
 
-## Accelerated plan
+```sh
+git clone https://github.com/ARS1002/Build-with-Codex.git
+cd Build-with-Codex
+node --test
+```
+
+The tests cover incomplete entries, missing telemetry, transcript formatting and the evidence upload size limit. For local use, see the [evidence guide](evidence/README.md). The journal and generated report stay in the ignored `.local/` directory. Only use synthetic examples in this public repository.
+
+## Development plan
 
 | Stage | Deliverable | Acceptance check |
 | --- | --- | --- |
@@ -19,15 +27,8 @@ The [challenge page](https://www.geeksforgeeks.org/build-with-codex-access-code)
 | Ship | Public repository and runnable release or live URL | Verify both links without signing in |
 | Automate | Repeatable checks | Run the same checks on each change |
 
-Target a usable demo in the first session. Reserve the next session for a clean run, evidence review and release. These are working targets, not official milestones.
+## Release checklist
 
-## Submission checklist
-
-- [ ] Confirm workshop date, eligibility and cutoff with the organiser.
-- [ ] Replace this introduction with the product name, problem, demo and quick start.
-- [ ] Public repository with source, meaningful commits, AGENTS.md and product tests.
-- [ ] One reviewed evidence file within the form's 10 MB limit. Include actual Codex work, model and effort choices, stage evidence and available usage records.
-- [ ] Working public link or runnable release with setup instructions.
-- [ ] Review for sensitive data before publishing or uploading.
-
-See [evidence instructions](evidence/README.md).
+- [ ] Add the product demo, source, setup instructions and regression tests.
+- [ ] Check the release from a fresh checkout and verify the public links.
+- [ ] Review the history and evidence for private information before submission.
