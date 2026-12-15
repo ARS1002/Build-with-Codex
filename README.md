@@ -16,6 +16,21 @@ The tests cover incomplete entries, missing telemetry, transcript formatting and
 
 See the [Windows workstation guide](docs/windows.md) for optional setup, diagnostics, local reviews and SQLite. Start a change with the [planning checklist](docs/plan.md).
 
+## Pull request checks
+
+[GitHub Actions](.github/workflows/pull-request.yml) checks pull requests when
+opened, updated with new commits, reopened or marked ready for review.
+Node tests and an in-memory SQLite check run on Linux with Node 22 and
+Windows with Node 24. Gitleaks scans the commits introduced by the PR with
+redaction enabled. A separate check rejects tracked private evidence and
+local databases. The pnpm job verifies the lockfile without running install
+scripts and fails on high or critical dependency advisories.
+
+To reproduce locally, run `node --test`, `python -I scripts/check-db.py`,
+`pnpm install --frozen-lockfile --ignore-scripts` and `pnpm audit --audit-level high`.
+On Windows, `.\scripts\security.ps1` scans all local Git history and staged
+changes. Inspect the full diff before sharing. Passing checks do not merge a PR.
+
 ## Development plan
 
 | Stage | Deliverable | Acceptance check |
