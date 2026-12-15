@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "connor4312.nodejs-testing",
+    "davidanson.vscode-markdownlint",
+    "ms-vscode.powershell",
+    "github.vscode-pull-request-github"
+  ]
+}

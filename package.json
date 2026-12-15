@@ -1,0 +1,13 @@
+{
+  "name": "build-with-codex",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "coverage": "node --test --experimental-test-coverage"
+  }
+}
