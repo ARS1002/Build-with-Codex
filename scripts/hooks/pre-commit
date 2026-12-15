@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+branch=$(git symbolic-ref --quiet --short HEAD || true)
+if [ "$branch" = main ]; then
+    echo "Create a development branch before committing." >&2
+    exit 1
+fi
+git diff --cached --check
+if command -v gitleaks >/dev/null 2>&1; then
+    scanner=gitleaks
+else
+    scanner="$LOCALAPPDATA/Programs/Gitleaks/gitleaks.exe"
+fi
+"$scanner" git --pre-commit --staged --redact=100 --no-banner .
