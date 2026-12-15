@@ -14,3 +14,11 @@ This is a new solo challenge workspace. Work from this directory. Leave ShopLedg
 - Record the model, effort and usage only when observed. Distinguish a thread setting from a per-call measurement. Never reconstruct hidden reasoning or missing token counts.
 - Keep private transcripts under .local/. Review the generated pack before sharing. A successful tooling check does not imply the product is ready.
 - Open this folder as the project root for future sessions. Continue from README.md.
+
+## Project Possibilities
+- Humans are possibilities, not resources. Keep branding configurable.
+- Core workflows, development, tests and builds must run without LLM credentials or AI subscriptions. Optional AI must be disabled by default and have a conventional fallback.
+- Read STATUS.md and docs/architecture/ARCHITECTURE.md before implementation. Keep status, next steps, setup and decision records current.
+- Use synthetic fixtures only; no Aadhaar, PAN or biometrics in MVP. Never fabricate verification or opaque AI rejection.
+- Enforce tenant authorization and transactional quota invariants. Public portfolios use explicit field allowlists.
+- Do not scaffold frameworks or install dependencies until architecture review. Preserve evidence tooling and record only actual observed Codex usage.
