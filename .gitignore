@@ -1,0 +1,13 @@
+# Keep local evidence and user data out of commits
+.local/
+*.log
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+node_modules/
+dist/
+coverage/
+.DS_Store
+Thumbs.db
